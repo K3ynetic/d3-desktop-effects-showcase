@@ -1,0 +1,25 @@
+# Cyber Tokyo
+
+Magenta code, cyan heads and a warm word accent.
+
+![Illustrated palette study, not a D3 screenshot](../../assets/themes/cyber-tokyo.png)
+
+**Manual starting point, not an app-qualified preset.** Select the intended display first. Choose Pulse Motion (the label may include an explanatory suffix), then set the values below using the nearest available controls. Percentages are relative control settings, not a performance measure.
+
+| Control | Starting value |
+| --- | --- |
+| Code | `#E448C4` |
+| Head | `#86F5FF` |
+| Words | `#FFCF5C` |
+| Rate | 110% |
+| Glyph Mutation | 120% |
+| Density | 135% |
+| Rain Transparency | 20% |
+| Rain Visibility Boost | 65% |
+| Lightning / Water / Discharge / Glitches | All off |
+
+Enter each hex value and choose Apply Color. Leave existing phrase content, wallpaper, display identity and login settings alone. Save to a preset slot only after confirming which display and slot will change. Pause or quit if motion is uncomfortable.
+
+The illustration is a palette study. Appearance in D3 depends on the app version, wallpaper, motion mode and display. Automated v1 round trips were reported in local build 24; actual rendering of this look and shipping import/export remain unverified. See [test status](../TEST-STATUS.md). The [v1 example](../examples/cyber-tokyo.d3theme) contains visual settings only and is not a raw preference export. Use manual steps until a released app explicitly supports it.
+
+[All recipes](../GALLERY.md) · [Walkthrough](../../docs/WALKTHROUGH.md)
