@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "Arctic Zero",
+  "motion": "Sub Zero",
+  "code": "#8DCDE0",
+  "head": "#F5FDFF",
+  "words": "#BBEAF2",
+  "rate": 55,
+  "glyphMutation": 45,
+  "density": 70,
+  "transparency": 35,
+  "visibilityBoost": 45,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}

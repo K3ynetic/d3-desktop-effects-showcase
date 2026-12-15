@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "DIL Black Gold",
+  "motion": "Calm",
+  "code": "#D4AF37",
+  "head": "#FFF1B8",
+  "words": "#FFB000",
+  "rate": 85,
+  "glyphMutation": 65,
+  "density": 140,
+  "transparency": 15,
+  "visibilityBoost": 60,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}

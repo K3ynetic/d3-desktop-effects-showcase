@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "Crimson Override",
+  "motion": "Storm",
+  "code": "#B82538",
+  "head": "#FFE1D9",
+  "words": "#FF694F",
+  "rate": 130,
+  "glyphMutation": 110,
+  "density": 150,
+  "transparency": 20,
+  "visibilityBoost": 60,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}

@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "Solar Flare",
+  "motion": "Dynamic",
+  "code": "#E88A28",
+  "head": "#FFE4A3",
+  "words": "#FFCC4D",
+  "rate": 115,
+  "glyphMutation": 100,
+  "density": 145,
+  "transparency": 20,
+  "visibilityBoost": 60,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}

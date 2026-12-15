@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "Classic Codefall",
+  "motion": "Calm",
+  "code": "#28FF58",
+  "head": "#A0FFBE",
+  "words": "#F1FFF5",
+  "rate": 100,
+  "glyphMutation": 100,
+  "density": 125,
+  "transparency": 10,
+  "visibilityBoost": 65,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}

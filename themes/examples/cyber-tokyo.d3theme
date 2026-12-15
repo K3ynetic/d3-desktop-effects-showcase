@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "Cyber Tokyo",
+  "motion": "Pulse",
+  "code": "#E448C4",
+  "head": "#86F5FF",
+  "words": "#FFCF5C",
+  "rate": 110,
+  "glyphMutation": 120,
+  "density": 135,
+  "transparency": 20,
+  "visibilityBoost": 65,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}

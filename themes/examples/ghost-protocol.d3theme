@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "Ghost Protocol",
+  "motion": "Sub Zero",
+  "code": "#62706B",
+  "head": "#DDE5E0",
+  "words": "#A9B6AE",
+  "rate": 45,
+  "glyphMutation": 35,
+  "density": 45,
+  "transparency": 55,
+  "visibilityBoost": 25,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}

@@ -1,0 +1,18 @@
+{
+  "format": "d3theme",
+  "version": 1,
+  "name": "Deep Ocean",
+  "motion": "Drift",
+  "code": "#197FA8",
+  "head": "#A0E7F5",
+  "words": "#70CFC5",
+  "rate": 65,
+  "glyphMutation": 60,
+  "density": 90,
+  "transparency": 30,
+  "visibilityBoost": 45,
+  "lightning": false,
+  "water": false,
+  "discharge": false,
+  "glitches": false
+}
