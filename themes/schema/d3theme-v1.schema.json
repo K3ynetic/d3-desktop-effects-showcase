@@ -1,0 +1,101 @@
+{
+  "$schema": "https://json-schema.org/draft-07/schema#",
+  "title": "D3 visual theme v1 \u2014 portfolio candidate",
+  "description": "Local interoperability candidate. App support and round-trip behavior require independent verification. Names use printable ASCII in this conservative portfolio submission profile.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "format",
+    "version",
+    "name",
+    "motion",
+    "code",
+    "head",
+    "words",
+    "rate",
+    "glyphMutation",
+    "density",
+    "transparency",
+    "visibilityBoost",
+    "lightning",
+    "water",
+    "discharge",
+    "glitches"
+  ],
+  "properties": {
+    "format": {
+      "const": "d3theme"
+    },
+    "version": {
+      "const": 1,
+      "type": "integer"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^[\\x20-\\x7E]*[!-~][\\x20-\\x7E]*$"
+    },
+    "motion": {
+      "enum": [
+        "Sub Zero",
+        "Calm",
+        "Storm",
+        "Dynamic",
+        "Drift",
+        "Pulse",
+        "Downpour",
+        "Overdrive"
+      ]
+    },
+    "code": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "head": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "words": {
+      "type": "string",
+      "pattern": "^#[0-9A-Fa-f]{6}$"
+    },
+    "rate": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 200
+    },
+    "glyphMutation": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 200
+    },
+    "density": {
+      "type": "integer",
+      "minimum": 10,
+      "maximum": 200
+    },
+    "transparency": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "visibilityBoost": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 100
+    },
+    "lightning": {
+      "type": "boolean"
+    },
+    "water": {
+      "type": "boolean"
+    },
+    "discharge": {
+      "type": "boolean"
+    },
+    "glitches": {
+      "type": "boolean"
+    }
+  }
+}
