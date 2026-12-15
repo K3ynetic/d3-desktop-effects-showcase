@@ -1,0 +1,28 @@
+name: "Suggest an improvement"
+description: "Describe the task and desired behavior"
+title: "[Request] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report: remove personal data. Do not attach source, binaries, raw preferences or personal wallpapers. Use official support for sensitive reports."
+  - type: textarea
+    id: goal
+    attributes:
+      label: "What would you like to do?"
+      description: "Describe the user need and a concrete example."
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: "Proposed behavior"
+      description: "Distinguish an idea from a feature you have already used."
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: "Alternatives and scope"
+      description: "What existing controls did you try? Keep source and private details out."
+    validations:
+      required: true

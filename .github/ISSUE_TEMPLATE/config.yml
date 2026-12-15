@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private support or security concern
+    url: https://dixon-innovative-labs.squarespace.com/support
+    about: Use official support before sending sensitive information. Public issues are public.
+  - name: Privacy policy
+    url: https://dixon-innovative-labs.squarespace.com/privacy
+    about: Read DIL's published privacy policy.

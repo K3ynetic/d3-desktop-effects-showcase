@@ -1,0 +1,28 @@
+name: "Report a problem"
+description: "Describe a reproducible behavior without private data"
+title: "[Issue] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report: remove personal data. Do not attach source, binaries, raw preferences or personal wallpapers. Use official support for sensitive reports."
+  - type: textarea
+    id: environment
+    attributes:
+      label: "Product and environment"
+      description: "App or companion, version, macOS version, Mac chip and display count. No serial numbers or usernames."
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: "Steps, expected result and actual result"
+      description: "Use synthetic phrases and a simple background. Include whether the issue repeats."
+    validations:
+      required: true
+  - type: textarea
+    id: privacy
+    attributes:
+      label: "Privacy check"
+      description: "Confirm that this report and any attachments contain no personal data, source, raw preferences or private assets."
+    validations:
+      required: true

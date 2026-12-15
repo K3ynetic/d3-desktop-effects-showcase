@@ -1,0 +1,28 @@
+name: "Propose a visual recipe"
+description: "Share original visual settings only"
+title: "[Theme] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public report: remove personal data. Do not attach source, binaries, raw preferences or personal wallpapers. Use official support for sensitive reports."
+  - type: textarea
+    id: recipe
+    attributes:
+      label: "Name and visual recipe"
+      description: "List motion, Code/Head/Words colors, percentages and toggles. No raw presets or paths."
+    validations:
+      required: true
+  - type: textarea
+    id: preview
+    attributes:
+      label: "Preview and test status"
+      description: "Say illustration or actual capture. For actual captures state app version. Redact personal information."
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: "Rights and privacy statement"
+      description: "Say whether this is your original work and what public use you permit. Remove contact details and personal data. Do not claim a feature is shipped without evidence."
+    validations:
+      required: true
