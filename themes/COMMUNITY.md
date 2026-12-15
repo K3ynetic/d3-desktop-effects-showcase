@@ -10,4 +10,4 @@ Seasonal collections are optional editorial selections: a quiet winter palette, 
 
 Review each proposal for strict fields/ranges, original identity, readable colors, correct illustration labeling, privacy and rights. Validate the file again after any change. A schema pass is not proof of in-app appearance, accessibility or performance. Publish app-version test results only when they exist.
 
-The current eight themes are original portfolio candidates. Community submission and featuring remain a proposed process until the showcase is approved and published.
+The current eight themes are original portfolio candidates. Use the Propose a visual recipe issue form to suggest a look. Official DIL featuring still requires content and rights review.
