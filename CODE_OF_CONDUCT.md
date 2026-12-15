@@ -8,4 +8,4 @@ Keep reports relevant and reproducible. Mark concepts as concepts and tested res
 
 Maintainers may edit or remove content that violates these guidelines, ask for a change, lock a discussion, or restrict participation. Moderation depends on context; no fixed response time is promised. Report a concern privately through [DIL Support](https://dixon-innovative-labs.squarespace.com/support). Do not repost the private material while reporting it.
 
-These guidelines cover the proposed showcase's issues, discussions and contributions. They do not create a separate support contract or an app license.
+These guidelines cover the showcase's issues, discussions and contributions. They do not create a separate support contract or an app license.

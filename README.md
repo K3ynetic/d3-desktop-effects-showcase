@@ -12,7 +12,7 @@ D3 brings animated code rain to your Mac desktop, behind your app windows. Shape
 
 ## Availability
 
-This showcase is being prepared ahead of a verified public release. The approved listing copy records version 1.0, build 23 as submitted for review on November 25, 2026. That is a dated submission record, not a current review decision or a download announcement. A public App Store listing was not verified in the December 15 check.
+This documentation showcase is public; a public app release has not yet been verified. The approved listing copy records version 1.0, build 23 as submitted for review on November 25, 2026. That is a dated submission record, not a current review decision or a download announcement. A public App Store listing was not verified in the December 15 check.
 
 There is no app or screensaver download in this repository. We will add a Store link only after its public availability is confirmed.
 
