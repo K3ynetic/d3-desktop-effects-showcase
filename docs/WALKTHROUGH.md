@@ -4,7 +4,7 @@ This walkthrough follows approved build 23 listing text and screenshots. It has 
 
 ## 1. Start gently
 
-After obtaining a verified release through its official channel, open D3 and leave part of your wallpaper visible. Choose the display you want to adjust. Start with Drift Motion or Sub Zero Motion and turn optional electrical effects off while choosing your colors.
+After obtaining D3 v1.0 from the [Mac App Store](https://apps.apple.com/us/app/id6834151679), open D3 and leave part of your wallpaper visible. Choose the display you want to adjust. Start with Drift Motion or Sub Zero Motion and turn optional electrical effects off while choosing your colors.
 
 ## 2. Shape the code
 

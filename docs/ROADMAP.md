@@ -5,10 +5,10 @@ Plans describe direction, not delivery dates or purchase commitments.
 | Area | Status in this showcase |
 | --- | --- |
 | Desktop rain, motion controls, colors, phrases and per-display presets | Described in approved build 23 customer materials |
-| Public App Store availability | Not verified in December 15 public lookup; no download badge |
+| Public App Store availability | [v1.0 released December 16, 2026](https://apps.apple.com/us/app/id6834151679); $1.99 USD one-time, U.S. only; Apple silicon M1 or later, macOS 27.0+ |
 | Standalone documentation showcase | [Published documentation showcase](https://github.com/K3ynetic/d3-desktop-effects-showcase); app source and binaries excluded |
 | Eight visual recipes | Original manual starting points; illustrated, not app-qualified theme captures |
-| `.d3theme` import/export | Local build 24 automated round-trip checks reported by D3 development; shipping support unverified |
+| `.d3theme` import/export | Future feature, not included in released v1.0; local development tests are not a released-feature claim |
 | Community theme submissions | Proposed moderated process; no community catalog or upload service is currently operated here |
 | D3 CodeFall Screensaver | Separate free companion plan; no qualified public binary or installation claim |
 | Authentic video | Planned capture brief; no video supplied in approved materials |

@@ -1,6 +1,6 @@
 # Support and privacy
 
-The approved desktop-app listing states that no app account is required and presets, phrases and imported images stay on the Mac. This is a description of the submitted product, not a new independent network/privacy audit. Opening an external website or using GitHub involves that service's own data practices.
+The approved desktop-app listing states that no app account is required and presets, phrases and imported images stay on the Mac. This describes the released product listing, not a new independent network/privacy audit. Opening an external website or using GitHub involves that service's own data practices.
 
 - [Official support](https://dixon-innovative-labs.squarespace.com/support)
 - [Official privacy policy](https://dixon-innovative-labs.squarespace.com/privacy)
