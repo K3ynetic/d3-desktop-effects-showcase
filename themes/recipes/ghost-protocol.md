@@ -20,6 +20,6 @@ A restrained gray-green palette with a quiet pace.
 
 Enter each hex value and choose Apply Color. Leave existing phrase content, wallpaper, display identity and login settings alone. Save to a preset slot only after confirming which display and slot will change. Pause or quit if motion is uncomfortable.
 
-The illustration is a palette study. Appearance in D3 depends on the app version, wallpaper, motion mode and display. Automated v1 round trips were reported in local build 24; actual rendering of this look and shipping import/export remain unverified. See [test status](../TEST-STATUS.md). The [v1 example](../examples/ghost-protocol.d3theme) contains visual settings only and is not a raw preference export. Use manual steps until a released app explicitly supports it.
+The illustration is a palette study. Appearance in D3 depends on the app version, wallpaper, motion mode and display. Automated v1 round trips were reported in local build 24; actual rendering of this look remains unverified. Theme-file import/export is a future feature, not included in released v1.0. See [test status](../TEST-STATUS.md). The [v1 example](../examples/ghost-protocol.d3theme) contains visual settings only and is not a raw preference export. Use manual steps until a released app explicitly supports it.
 
 [All recipes](../GALLERY.md) · [Walkthrough](../../docs/WALKTHROUGH.md)
