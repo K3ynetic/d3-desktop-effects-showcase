@@ -1,6 +1,6 @@
 # Theme interoperability test status
 
-December 15, 2026. **Local development evidence only; no released App Store import/export claim.**
+Development evidence recorded December 15, 2026. **Release clarification, December 16: theme-file import/export is a future feature and is not included in released v1.0.**
 
 | Check | Evidence and limitation |
 | --- | --- |
@@ -11,7 +11,7 @@ December 15, 2026. **Local development evidence only; no released App Store impo
 | Native Open, Preview, Apply and Save | D3 development reports passing for DIL Black Gold on a test display; not all eight themes were reported through native UI |
 | Finder reopening | D3 development reports reopening the exported DIL Black Gold file in the running app |
 | Cold launch and actual theme rendering | Unverified |
-| Shipping App Store support | Unverified; do not advertise as released |
+| Released v1.0 support | Theme-file import/export is not included; future feature only |
 | Visual appearance of eight recipes | Palette illustrations only; no authentic theme captures supplied |
 | Cross-version support and all failure/cancel paths | Not independently verified by this portfolio |
 

@@ -1,6 +1,6 @@
 # `.d3theme` v1 — visual-settings interchange candidate
 
-**Local development contract · App implementation underway · Shipping import/export unverified**
+**Future feature · Local development contract · Theme-file import/export is not included in released v1.0**
 
 The portfolio examples use the exact v1 field set supplied by D3 development on December 15, 2026. This document is a proposal for sharing visual settings, not an instruction to restore raw app preferences.
 

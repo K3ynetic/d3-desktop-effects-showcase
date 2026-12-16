@@ -1,6 +1,6 @@
 # Eight starting points for your desktop
 
-**Manual recipes · Original palette studies · Native import/export not verified in a shipping build**
+**Manual recipes · Original palette studies · Theme-file import/export is a future feature, not included in v1.0**
 
 All gallery artwork is illustrative, not output captured from D3. Use a recipe as a starting point and tune it on your own display. Optional effects start off in every example; switch them on deliberately if comfortable.
 
