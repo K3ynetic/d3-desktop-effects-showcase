@@ -12,9 +12,13 @@ D3 brings animated code rain to your Mac desktop, behind your app windows. Shape
 
 ## Availability
 
-This documentation showcase is public; a public app release has not yet been verified. The approved listing copy records version 1.0, build 23 as submitted for review on November 25, 2026. That is a dated submission record, not a current review decision or a download announcement. A public App Store listing was not verified in the December 15 check.
+**D3 v1.0 for Mac released December 16, 2026.** [View D3 on the Mac App Store](https://apps.apple.com/us/app/id6834151679).
 
-There is no app or screensaver download in this repository. We will add a Store link only after its public availability is confirmed.
+**$1.99 USD · One-time purchase · U.S. only**
+
+Requires an Apple silicon Mac with an **M1 chip or later** and **macOS 27.0 or later**.
+
+The paid app is distributed through the Mac App Store. This repository contains documentation, images and visual recipes; application source stays private and no app binaries are hosted here. No screensaver download is supplied here.
 
 ## See D3
 
@@ -39,13 +43,13 @@ See the [five genuine captures](docs/MEDIA.md) and [scope of compatibility claim
 
 The gallery cards are **illustrated palette studies**, not screenshots of those themes running in D3. Manual recipes are starting points to tune on your own display.
 
-The accompanying `.d3theme` files follow the proposed v1 interchange format. **Import/export support is under development and has not been verified in a shipping build.** Use the manual recipes until a released version explicitly supports the format. Do not copy raw application preferences.
+The accompanying `.d3theme` files follow the proposed v1 interchange format. **Theme-file import/export is a future feature and is not included in released v1.0.** Use the manual recipes until a released version explicitly supports the format. Do not copy raw application preferences.
 
 D3 development reports automated import, apply, export and re-import checks passing for these eight examples in local build 24. This is a local development result. Development also reports native Open, Preview, Apply and Save plus Finder reopening for DIL Black Gold in the running app. Cold launch and actual theme rendering remain unverified. See [theme test status](themes/TEST-STATUS.md).
 
 ## Desktop app and screensaver are separate
 
-D3 is the paid desktop application planned for the Mac App Store. **D3 CodeFall Screensaver** is a proposed separate, free companion, installed independently if it is released. It is not included with the desktop app, is not needed for normal desktop operation, and has no download here. Read the [companion plan](companion/README.md).
+D3 v1.0 is the paid desktop application available on the [Mac App Store](https://apps.apple.com/us/app/id6834151679). **D3 CodeFall Screensaver** is a proposed separate, free companion, installed independently if it is released. It is not included with the desktop app, is not needed for normal desktop operation, and has no download here. Read the [companion plan](companion/README.md).
 
 ## Join the conversation
 
@@ -53,6 +57,6 @@ Share a visual recipe, describe a reproducible issue, or suggest an improvement.
 
 ## Links
 
-[D3 product information](https://dixon-innovative-labs.squarespace.com/d3-desktop) · [DIL Support](https://dixon-innovative-labs.squarespace.com/support) · [Privacy policy](https://dixon-innovative-labs.squarespace.com/privacy) · [K3ynetic](https://github.com/K3ynetic)
+[Mac App Store](https://apps.apple.com/us/app/id6834151679) · [D3 product information](https://dixon-innovative-labs.squarespace.com/d3-desktop) · [DIL Support](https://dixon-innovative-labs.squarespace.com/support) · [Privacy policy](https://dixon-innovative-labs.squarespace.com/privacy) · [K3ynetic](https://github.com/K3ynetic)
 
 The linked pages were publicly reachable on December 15, 2026. Their policies and availability may change. [Roadmap](docs/ROADMAP.md) · [Articles](articles/README.md) · [Rights and attribution](RIGHTS.md)
